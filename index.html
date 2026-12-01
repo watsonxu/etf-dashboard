@@ -859,6 +859,30 @@ function renderFocus(){
     <div class="note-sm">逐年为年报披露的每股市值涨跌幅（2025–26 为 A 股价格）；三家可投资标的的同口径比较见页面上方「三家一起比」。</div>
   </div>
 
+  <div class="three">
+    <div class="card">
+      <h2>标普500 分期限收益</h2>
+      <div class="tblwrap"><table>
+        <thead><tr><th class="l">区间</th><th>年数</th><th>累计倍数</th><th>年化</th></tr></thead>
+        <tbody>${pRows(sp.periods)}</tbody></table></div>
+      <div class="note-sm">价格指数，按年末点位。成立以来 171.6 倍 / 7.66%；含股息估算约 10.6%。</div>
+    </div>
+    <div class="card">
+      <h2>纳指100 分期限收益</h2>
+      <div class="tblwrap"><table>
+        <thead><tr><th class="l">区间</th><th>年数</th><th>累计倍数</th><th>年化</th></tr></thead>
+        <tbody>${pRows(ndx.periods_full)}</tbody></table></div>
+      <div class="note-sm">价格指数，1985 年起按年末点位。成立以来 215.7 倍 / 14.0%。</div>
+    </div>
+    <div class="card">
+      <h2>伯克希尔·哈撒韦 分期限收益</h2>
+      <div class="tblwrap"><table>
+        <thead><tr><th class="l">区间</th><th>年数</th><th>累计倍数</th><th>年化</th></tr></thead>
+        <tbody>${pRows(brk.periods_full)}</tbody></table></div>
+      <div class="note-sm">1965–2024 年报口径、2025–26 为 A 股价格；累计 6.94 万倍 / 20.05%。</div>
+    </div>
+  </div>
+
   <div class="card">
     <h2>滚动持有：持有多久，亏钱的概率才归零</h2>
     <div class="desc">标普500，1957/3–2026/11 月度滚动。</div>
